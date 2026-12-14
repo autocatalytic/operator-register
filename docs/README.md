@@ -1,13 +1,36 @@
-# Reading the Register
+# Governing documents
 
-The Rules, the Pledge, and the designated oracles bundle live inside the Register itself. They are not reproduced here.
+The texts the Register runs on, published here for reading and comment before the founding cohort signs.
 
-To read them, join the Register:
+| File | Version | What it is |
+|---|---|---|
+| `pledge.md` | 0.4 | The oath. Exactly the bytes an operator signs. |
+| `pledge-primer.md` | 0.4 | What each clause means. Explanatory, not binding. |
+| `rules.md` | 0.11 | Classification, petitions, the committee, versioning. |
+| `oracles.md` | 0.1 | The monitors the Register classifies on, pinned by hash. |
 
-**https://app.extol.work/groups/node-operator-register**
+Start with the pledge. It is half a page.
 
-Non-signers welcome 🤟
+## Comment
 
-## Independent verification
+Open an issue, or propose a change as a pull request against the file and discuss it there. A merged change becomes a new version only when it is notarized; the commit is then tagged (`pledge-v0.5`, `rules-v0.12`) and the table updated. Until then `main` may be ahead of what operators have signed; the signing tool always uses the notarized version.
 
-All three governing documents are stored on Arweave and anchored on Solana mainnet SAS. A reader who wants to verify independently can inspect the on-chain attestation record directly. The Register's coordinator channel will provide the Arweave transaction IDs and SAS attestation PDAs on request.
+Non-signers welcome 🤟 The Register itself is at https://app.extol.work/groups/node-operator-register.
+
+## Verify
+
+Each notarized version is stored on Arweave and notarized on Solana mainnet through the Solana Attestation Service.
+
+1. Fetch the text from Arweave using the transaction id for that version.
+2. `sha256sum` the file you fetched (e.g. `sha256sum rules.md`)
+3. Compare with `data_hash` in the SAS attestation.
+
+Canonical form is UTF-8, LF line endings, one trailing newline.
+
+| Document | Version | Arweave tx | SAS attestation |
+|---|---|---|---|
+| pledge.md | 0.4 | | |
+| rules.md | 0.11 | ojoqksJ_n32JfnnKCGyY64ZyjcMUijmEh5nsWwbAszo | 3T7ws2dkXvqy68Lt6UusqGVm85JFtuHriPuurBQk5VrW |
+| oracles.md | 0.1 | Eh8Q8I6a3lyO5FIqJxlIks6pUYrn7MN3qQdNpNJBtgQ | 6QWR4QErF4ygnjRfPfULamfs8u3HFCg5wFm1S1EzYXP8 |
+
+A blank cell means that version has not been notarized yet.
