@@ -14,7 +14,17 @@ This signature is the promise.
 
 ## The nature of the clauses
 
-**Clause 1: the conduct.** I answer for my slots, and nobody's transaction is turned against them there. The first sentence is strict liability stated as what it is: whoever assembles the block, stock client, patched client, or an outsourced builder, the outcome in the slot belongs to the operator who holds it. Delegation is normal and the clause says so; it never launders conduct. The second sentence is the test, and it is about contents, not position. Sandwiching, frontrunning, and holding a transaction back so someone can trade on it first all use what a sender revealed against that sender, or against the buyers who follow it into the same market. Priority fees, tips, and scheduler policy sell position, which a fee market sells anyway, and are outside the oath. New products are judged by the same test rather than added to a list. The third sentence covers the leak itself, wherever the trade lands: a pending transaction passed from my node, my client, or my builder to someone who trades ahead of it is a breach even when the trade lands in another operator's slot. Seeing transactions in order to build a block is not learning them in time to trade ahead of them. The fourth sentence closes the side door: no share of revenue from strategies that do these things. The fifth sentence leaves the operator's ordering choices alone, including the choice of client and builder. Who pays for access or position is not sworn; an operator may declare it on the record, and readers weigh declarations as they choose.
+**Clause 1: the conduct.** I answer for my slots, and nobody's transaction is turned against them there.
+
+*I answer for every block produced in my slots, whoever assembles it.* Strict liability stated as what it is: whoever assembles the block, stock client, patched client, or an outsourced builder, the outcome in the slot belongs to the operator who holds it. Delegation is normal and the clause says so; it never launders conduct.
+
+*No transaction's contents are turned against the person who sent it or anyone trading alongside it.* This is the test, and it is about contents, not position. Sandwiching, frontrunning, and holding a transaction back so someone can trade on it first all use what a sender revealed against that sender, or against the buyers who follow it into the same market. Priority fees, tips, and scheduler policy sell position, which a fee market sells anyway, and are outside the oath. New products are judged by the same test rather than added to a list.
+
+*No one learns a transaction's contents from me, or from software I run, in time to trade ahead of it.* The leak itself, wherever the trade lands: a pending transaction passed from my node, my client, or my builder to someone who trades ahead of it is a breach even when the trade lands in another operator's slot. Seeing transactions in order to build a block is not learning them in time to trade ahead of them.
+
+*I take no revenue from strategies that do these things.* The side door, closed.
+
+*Ordering within my slots is otherwise mine to choose.* The operator's ordering choices are left alone, including the choice of client and builder. Who pays for access or position is not sworn; an operator may declare it on the record, and readers weigh declarations as they choose.
 
 **Clause 2: the scope.** The signature covers the whole name, not a curated subset. Omitting a node isn't a gap, it's a false statement on a public roll. The carve-out: beneficial interest is in, pure client hosting is out, hosted nodes where you control ordering conduct are back in. Whoever decides what happens in the window owns the conduct.
 
