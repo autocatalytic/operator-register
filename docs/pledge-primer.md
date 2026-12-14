@@ -15,7 +15,7 @@ This signature is the promise.
 ## The nature of the clauses
 
 ### Clause 1 
-** The conduct.** I answer for my slots, and nobody's transaction is turned against them there.
+**The conduct.** I answer for my slots, and nobody's transaction is turned against them there.
 
 *I answer for every block produced in my slots, whoever assembles it.* Strict liability stated as what it is: whoever assembles the block, stock client, patched client, or an outsourced builder, the outcome in the slot belongs to the operator who holds it. Delegation is normal and the clause says so; it never launders conduct.
 
