@@ -30,7 +30,8 @@ Canonical form is UTF-8, LF line endings, one trailing newline.
 | Document | Version | Arweave tx | SAS attestation |
 |---|---|---|---|
 | pledge.md | 0.4 | | |
+| pledge.md | 0.3 | M5zzpo4a39fi9IysLrqf595wiMUMT2ayFiC-QUD9mVI | 6VBX5pGWcy7d2rCH54z6vXtJKHAtMm8k5prFbu51aCQv |
 | rules.md | 0.11 | ojoqksJ_n32JfnnKCGyY64ZyjcMUijmEh5nsWwbAszo | 3T7ws2dkXvqy68Lt6UusqGVm85JFtuHriPuurBQk5VrW |
 | oracles.md | 0.1 | Eh8Q8I6a3lyO5FIqJxlIks6pUYrn7MN3qQdNpNJBtgQ | 6QWR4QErF4ygnjRfPfULamfs8u3HFCg5wFm1S1EzYXP8 |
 
-A blank cell means that version has not been notarized yet.
+A blank cell means that version has not been notarized yet. Pledge v0.4 is the draft under review in this repo; v0.3 is the notarized pledge the signing tool uses today, until v0.4 is notarized and the pins are bumped.

@@ -4,3 +4,18 @@
 .secrets/
 node_modules/
 *.log
+
+# research / scratch (not part of the register toolkit)
+leader_sched_*/
+leader_schedules.tgz
+trail_*/
+trail_*.tgz
+trail_targets.txt
+wide_*.csv
+wide_latest.json
+single-slot-sandwich-stats.json
+wallet_trail.py
+
+# stray test keypair (belt-and-suspenders; also move it out of the repo dir)
+test-arweave1
+test-arweave1.pub
