@@ -14,7 +14,8 @@ This signature is the promise.
 
 ## The nature of the clauses
 
-**Clause 1: the conduct.** I answer for my slots, and nobody's transaction is turned against them there.
+### Clause 1 
+** The conduct.** I answer for my slots, and nobody's transaction is turned against them there.
 
 *I answer for every block produced in my slots, whoever assembles it.* Strict liability stated as what it is: whoever assembles the block, stock client, patched client, or an outsourced builder, the outcome in the slot belongs to the operator who holds it. Delegation is normal and the clause says so; it never launders conduct.
 
@@ -26,9 +27,11 @@ This signature is the promise.
 
 *Ordering within my slots is otherwise mine to choose.* The operator's ordering choices are left alone, including the choice of client and builder. Who pays for access or position is not sworn; an operator may declare it on the record, and readers weigh declarations as they choose.
 
-**Clause 2: the scope.** The signature covers the whole name, not a curated subset. Omitting a node isn't a gap, it's a false statement on a public roll. The carve-out: beneficial interest is in, pure client hosting is out, hosted nodes where you control ordering conduct are back in. Whoever decides what happens in the window owns the conduct.
+### Clause 2
+**The scope.** The signature covers the whole name, not a curated subset. Omitting a node isn't a gap, it's a false statement on a public roll. The carve-out: beneficial interest is in, pure client hosting is out, hosted nodes where you control ordering conduct are back in. Whoever decides what happens in the window owns the conduct.
 
-**Clause 3: the deal.** How you're checked, how you leave. Oracle flags are evidence, not verdicts: a conduct finding waits out a filing window, and a petition filed within it holds the finding until the committee decides, with your answer attached. An operator running an attested builder attaches the attestation; a sandwich that lands under an attested anti-sandwich policy is the builder's failure, and the record will say so. The signature covers the Rules hash and the oracle-set hash, so every consequence is enforcement of what you signed, never discretion: it is the same promise against whichever Rules the signature pins. The off-ramp is in the promise: amend or revoke before any covered epoch, leave without breach.
+### Clause 3
+**The deal.** How you're checked, how you leave. Oracle flags are evidence, not verdicts: a conduct finding waits out a filing window, and a petition filed within it holds the finding until the committee decides, with your answer attached. An operator running an attested builder attaches the attestation; a sandwich that lands under an attested anti-sandwich policy is the builder's failure, and the record will say so. The signature covers the Rules hash and the oracle-set hash, so every consequence is enforcement of what you signed, never discretion: it is the same promise against whichever Rules the signature pins. The off-ramp is in the promise: amend or revoke before any covered epoch, leave without breach.
 
 Recited: *I answer for my slots; this is my whole fleet; check me.*
 
